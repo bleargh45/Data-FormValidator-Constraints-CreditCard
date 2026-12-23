@@ -1,6 +1,8 @@
 Revision history for perl extension Data::FormValidator::Constraints::CreditCard:
 
 {{$NEXT}}
+    - CI now calls the shared "dzil-ci.yml" workflow from dzil-github-actions,
+      instead of carrying its own copy.
 
 0.05      2026-01-05 10:41:46-08:00 America/Vancouver
     - updated another expiry date in "t/creditcard.t" to reflect a year in the future
